@@ -95,13 +95,15 @@ This solution demonstrates how Excel can be used as a **full analytics and BI to
 
 ## 📁 Repository Structure
 
-financial-performance-dashboard_excel/
-│
-├── Financial_Performance_Dashboard.xlsx
-├── Dashboard_Screenshot.png
-├── PowerPivot_Model.png
-├── Key_Insights.pdf
+```
+Financial-Performance-Dashboard_Excel/
+│── Financial_Performance_Dashboard.xlsx
+│── Insight_Report.pdf
+│── screenshots/
+│   ├── Dashboard_Screenshot.png
+│   ├── PowerPivot_Screenshot.png
 └── README.md
+```
 ---
 
 ## 📈 Business Impact
